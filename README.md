@@ -1,3 +1,5 @@
+<p align="center"><strong>简体中文（当前）</strong>　|　<a href="https://github.com/jiatongsui10-dev/cgo-releases/blob/main/README.en.md">English</a></p>
+
 ![CGO · 多模型科研工作台，支持 Codex、Claude Code 和 Antigravity](showcase/cover.png)
 
 <p align="center">
