@@ -1,13 +1,13 @@
 <p align="center"><a href="https://github.com/jiatongsui10-dev/cgo-releases#readme">简体中文</a>　|　<strong>English (current)</strong></p>
 
-![CGO for Windows with Codex, Claude Code and Antigravity](showcase/cover-en.png)
+![Cogito for Windows with Codex, Claude Code and Antigravity](showcase/cover-en.png)
 
 <p align="center">
   <strong>Bring multiple models into one research project to read papers, check data and revise manuscripts.</strong>
 </p>
 
 <p align="center">
-  <a href="https://github.com/jiatongsui10-dev/cgo-releases/releases/download/v1.0.0-beta.1/CGO-1.0.0-beta.1-x64-setup.exe"><strong>↓ Download for Windows x64</strong></a> · <a href="https://github.com/jiatongsui10-dev/cgo-releases/releases/tag/v1.0.0-beta.1">v1.0.0-beta.1</a> · <a href="https://github.com/jiatongsui10-dev/cgo-releases/issues">Report an issue</a>
+  <a href="https://github.com/jiatongsui10-dev/cgo-releases/releases/download/v1.0.0-beta.2/CGO-1.0.0-beta.2-x64-setup.exe"><strong>↓ Download for Windows x64</strong></a> · <a href="https://github.com/jiatongsui10-dev/cgo-releases/releases/tag/v1.0.0-beta.2">v1.0.0-beta.2</a> · <a href="https://github.com/jiatongsui10-dev/cgo-releases/issues">Report an issue</a>
 </p>
 
 <p align="center">
@@ -18,7 +18,7 @@
 
 Open a reviewer comment in the right panel. Choose **Discuss options** to compare approaches or **Start collaboration** to assign roles. When you return to the project, the dashboard shows which comments still need attention.
 
-[![CGO desktop showing the Reviews panel for a sample battery life cycle assessment](showcase/reviews-en.png)](showcase/reviews-en.png)
+[![Cogito desktop showing the Reviews panel for a sample battery life cycle assessment](showcase/reviews-en.png)](showcase/reviews-en.png)
 
 <p align="center"><sub>Windows desktop · Fictional battery LCA project · Click any screenshot to enlarge</sub></p>
 
@@ -39,10 +39,10 @@ Open a reviewer comment in the right panel. Choose **Discuss options** to compar
 
 ## Quick start
 
-> **You only need one model CLI.** Bring an account you can sign in to with Codex, Claude Code or Antigravity. CGO does not include model accounts or free credits. The desktop app works without the Antigravity plugin.
+> **You only need one model CLI.** Bring an account you can sign in to with Codex, Claude Code or Antigravity. Cogito does not include model accounts or free credits. The desktop app works without the Antigravity plugin.
 
-1. **Install CGO.** Download the Windows `.exe` above, run it and choose an installation folder. The updater uses `.sig`, `.blockmap` and `latest.yml`. This repository distributes desktop releases only. GitHub's source archives do not contain the app.
-2. **Connect an engine.** Open **Settings → Engine connections** and select a provider. CGO detects installed command-line tools. If yours is missing, follow the installation and sign-in prompts. If detection fails, select the CLI executable manually and check your sign-in status.
+1. **Install Cogito.** Download the Windows `.exe` above, run it and choose an installation folder. The updater uses `.sig`, `.blockmap` and `latest.yml`. This repository distributes desktop releases only. GitHub's source archives do not contain the app.
+2. **Connect an engine.** Open **Settings → Engine connections** and select a provider. Cogito detects installed command-line tools. If yours is missing, follow the installation and sign-in prompts. If detection fails, select the CLI executable manually and check your sign-in status.
 3. **Start a chat.** General questions work without a project. To work with files, add a project folder and click **+** beside its name. For your first run, use a folder containing only sample files.
 4. **Try a read-only request.** Choose a model, reasoning effort and **Ask for review** below the message box. Send the prompt below and compare the response with your sample folder.
 
@@ -86,8 +86,8 @@ Expand a section for steps, outputs and limits. For a first project, start with 
 <summary><strong>02　Single-model chat, files, routing and context</strong></summary>
 
 1. **Pick an engine.** Select Antigravity, Codex or Claude, then choose a model and reasoning effort. Available levels depend on the CLI and signed-in account. Check the included materials when switching engines.
-2. **Attach context.** Use **+**, drag files in or paste a screenshot. Type `@` to reference context or `/` for skills and research commands. Include papers, evidence, reviews or analysis records. Context preview shows the prompt, rules and memory assembled by CGO. It cannot show provider-internal instructions.
-3. **Use routing.** Inspect the recommendation, history and availability. Accept a suggestion manually or let CGO choose at send time. Preferences, quota and local feedback inform the choice. Enable quota fallback only if the alternative provider may receive the same material.
+2. **Attach context.** Use **+**, drag files in or paste a screenshot. Type `@` to reference context or `/` for skills and research commands. Include papers, evidence, reviews or analysis records. Context preview shows the prompt, rules and memory assembled by Cogito. It cannot show provider-internal instructions.
+3. **Use routing.** Inspect the recommendation, history and availability. Accept a suggestion manually or let Cogito choose at send time. Preferences, quota and local feedback inform the choice. Enable quota fallback only if the alternative provider may receive the same material.
 4. **Benchmark on your own task.** Choose two models and compare anonymous answers against a checklist of numbers, units or terms. Pick A, B or a tie. This makes two model calls. You can also rate ordinary answers as accepted, partly accepted or needing rework. Treat recommendations based on few samples as provisional.
 5. **Manage long chats.** Hover over the context gauge for available usage, time to first text, speed, caching, five-hour and weekly quotas and reset times. Set an automatic restart threshold or reopen with a lighter context. Chat history stays intact, but the next turn carries only short excerpts from the last six messages. Save key decisions to project memory first.
 
@@ -169,14 +169,14 @@ For example, save “The functional unit is 1 kWh delivered over the battery lif
 <details>
 <summary><strong>09　openLCA modeling, impact calculation and scenario analysis</strong></summary>
 
-**Explore a database.** Open a database and start IPC in openLCA. In CGO's LCA workspace, enter the local port and connect. Search flows, processes, product systems and impact methods by name, category or ID. Inspect the relationship graph and exchange tables for amounts, units, providers and formulas.
+**Explore a database.** Open a database and start IPC in openLCA. In Cogito's LCA workspace, enter the local port and connect. Search flows, processes, product systems and impact methods by name, category or ID. Inspect the relationship graph and exchange tables for amounts, units, providers and formulas.
 
 **Build a model.** Back up the database first. Create a flow with its reference property, define a process with a quantitative reference flow and fill the input and output tables. Choose a reference process, linking strategy and process preference to build a product system. Preview and confirm each write.
 
 **Calculate and compare.** Choose a product system, impact method and demand. Calculate and save the scenario, or paste three columns of impact categories, values and units. Record the functional unit, boundaries, allocation and database version. Compare against a baseline on a common basis and export CSV.
 
 - **Sensitivity analysis.** Choose a baseline row, output and input parameters. Only rows changing one selected parameter relative to the baseline are compared. Elasticity is undefined for a zero baseline.
-- **Multi-objective analysis.** Choose at least two objectives and minimize or maximize each. CGO filters existing candidates for non-dominated rows, keeps ties and links back to the source. It does not generate new candidates outside the table.
+- **Multi-objective analysis.** Choose at least two objectives and minimize or maximize each. Cogito filters existing candidates for non-dominated rows, keeps ties and links back to the source. It does not generate new candidates outside the table.
 
 </details>
 
@@ -235,18 +235,18 @@ For example, save “The functional unit is 1 kWh delivered over the battery lif
 
 ## Updates and troubleshooting
 
-Check **Settings → General → About & updates**. If an older client misses a prerelease, download it from [Releases](https://github.com/jiatongsui10-dev/cgo-releases/releases). Back up your data, let running tasks finish, exit CGO from the system tray and install into the same folder.
+Check **Settings → General → About & updates**. If an older client misses a prerelease, download it from [Releases](https://github.com/jiatongsui10-dev/cgo-releases/releases). Back up your data, let running tasks finish, exit Cogito from the system tray and install into the same folder.
 
 <details>
-<summary>How do I verify the 1.0.0-beta.1 installer?</summary>
+<summary>How do I verify the 1.0.0-beta.2 installer?</summary>
 
 Open PowerShell in your download folder and run the following command.
 
 ```powershell
-Get-FileHash .\CGO-1.0.0-beta.1-x64-setup.exe -Algorithm SHA256
+Get-FileHash .\CGO-1.0.0-beta.2-x64-setup.exe -Algorithm SHA256
 ```
 
-The expected SHA-256 is `4F565A5569307BFAD700C0EFC98FF42BDB512BC2972F021C1A9F2001E9DEBA7D`. If it differs, do not run the installer. CGO verifies update signatures separately from Windows publisher certificates.
+Compare this hash with the SHA-256 digest beside the installer on the [release page](https://github.com/jiatongsui10-dev/cgo-releases/releases/tag/v1.0.0-beta.2). If it differs, do not run the installer. Cogito verifies update signatures separately from Windows publisher certificates.
 
 </details>
 
@@ -255,10 +255,10 @@ The expected SHA-256 is `4F565A5569307BFAD700C0EFC98FF42BDB512BC2972F021C1A9F200
 
 | Symptom | What to check |
 | --- | --- |
-| CGO opens but the model does not respond | Check the CLI path and sign-in status in Engine connections, then confirm model access and remaining quota. |
+| Cogito opens but the model does not respond | Check the CLI path and sign-in status in Engine connections, then confirm model access and remaining quota. |
 | The model cannot find a paper or project file | Check the project above the message box, local file availability and CLI access to the folder. |
 | Models keep using the wrong terminology | Check project memory and Settings → Rules & instructions, then verify the terminology in the context preview. |
 
 </details>
 
-Still stuck? [Open an issue](https://github.com/jiatongsui10-dev/cgo-releases/issues) with your CGO and Windows versions, engine, steps to reproduce and a redacted error message. Remove account details, private paths and unpublished research before posting.
+Still stuck? [Open an issue](https://github.com/jiatongsui10-dev/cgo-releases/issues) with your Cogito and Windows versions, engine, steps to reproduce and a redacted error message. Remove account details, private paths and unpublished research before posting.

@@ -1,13 +1,13 @@
 <p align="center"><strong>简体中文（当前）</strong>　|　<a href="https://github.com/jiatongsui10-dev/cgo-releases/blob/main/README.en.md">English</a></p>
 
-![CGO · 多模型科研工作台，支持 Codex、Claude Code 和 Antigravity](showcase/cover.png)
+![Cogito · 多模型科研工作台，支持 Codex、Claude Code 和 Antigravity](showcase/cover.png)
 
 <p align="center">
   <strong>读论文、核数据、改稿件，让多个模型围绕同一个研究项目分工。</strong>
 </p>
 
 <p align="center">
-  <a href="https://github.com/jiatongsui10-dev/cgo-releases/releases/download/v1.0.0-beta.1/CGO-1.0.0-beta.1-x64-setup.exe"><strong>↓ 下载 Windows x64 安装包</strong></a>　·　<a href="https://github.com/jiatongsui10-dev/cgo-releases/releases/tag/v1.0.0-beta.1">v1.0.0-beta.1</a>　·　<a href="https://github.com/jiatongsui10-dev/cgo-releases/issues">反馈问题</a>
+  <a href="https://github.com/jiatongsui10-dev/cgo-releases/releases/download/v1.0.0-beta.2/CGO-1.0.0-beta.2-x64-setup.exe"><strong>↓ 下载 Windows x64 安装包</strong></a>　·　<a href="https://github.com/jiatongsui10-dev/cgo-releases/releases/tag/v1.0.0-beta.2">v1.0.0-beta.2</a>　·　<a href="https://github.com/jiatongsui10-dev/cgo-releases/issues">反馈问题</a>
 </p>
 
 <p align="center">
@@ -18,7 +18,7 @@
 
 收到返修信后，在右侧查看每一条意见，点「讨论方案」比较思路，或点「发起协作」分工处理。回到项目时，首页会列出尚未解决的问题。
 
-[![CGO 桌面实拍，动力电池生命周期评价示例项目，右侧为审稿意见](showcase/reviews.png)](showcase/reviews.png)
+[![Cogito 桌面实拍，动力电池生命周期评价示例项目，右侧为审稿意见](showcase/reviews.png)](showcase/reviews.png)
 
 <p align="center"><sub>Windows 桌面实拍 · 虚构的动力电池 LCA 项目 · 点击图片可放大</sub></p>
 
@@ -39,9 +39,9 @@
 
 ## 第一次使用
 
-> **安装前先看**　请准备至少一个可登录的模型命令行工具（CLI）。CGO 不附带模型账号或免费额度，无需同时安装三家 CLI，也无需另装 Antigravity 插件。
+> **安装前先看**　请准备至少一个可登录的模型命令行工具（CLI）。Cogito 不附带模型账号或免费额度，无需同时安装三家 CLI，也无需另装 Antigravity 插件。
 
-1. **安装桌面端。** 下载上方的 `.exe`，运行安装程序并选择目录。GitHub 附件中的 `.sig`、`.blockmap` 和 `latest.yml` 供更新器使用。这个仓库只分发桌面版，下载 Source code 无法安装 CGO。
+1. **安装桌面端。** 下载上方的 `.exe`，运行安装程序并选择目录。GitHub 附件中的 `.sig`、`.blockmap` 和 `latest.yml` 供更新器使用。这个仓库只分发桌面版，下载 Source code 无法安装 Cogito。
 2. **接入一个引擎。** 打开「设置 → 引擎接入」，选择 Codex、Claude Code 或 Antigravity。已安装的 CLI 可自动检测，未安装时按页面提示安装并登录。如果检测失败，手动选择 CLI 可执行文件，再检查登录状态。
 3. **新建会话。** 普通问答可以不关联项目。要处理论文或代码，先添加一个项目文件夹，再点项目旁的「＋」。第一次建议用只放了样例文件的文件夹。
 4. **试跑一个只读任务。** 在输入框下方选好模型、推理强度和「请求审查」，发送下面这句话。查看回复列出的文件是否与样例目录一致。
@@ -115,7 +115,7 @@
 <details>
 <summary><strong>04　任务进度、时间线与右侧工具</strong></summary>
 
-- **追踪任务。** 发送后查看流式正文、当前阶段、公开的推理摘要和工具活动。展开记录查看引擎提供的命令、文件及耗时。CGO 只展示 CLI 实际返回的信息。时间线用分支区分主会话、子会话、等待、回信与失败，点击节点跳到对应消息。
+- **追踪任务。** 发送后查看流式正文、当前阶段、公开的推理摘要和工具活动。展开记录查看引擎提供的命令、文件及耗时。Cogito 只展示 CLI 实际返回的信息。时间线用分支区分主会话、子会话、等待、回信与失败，点击节点跳到对应消息。
 - **处理异常。** 在后台任务中查看状态、停止任务或回到会话。恢复中断任务会重新运行相应步骤，先检查是否已经产生文件或写入数据库。打开桌面通知可在离开当前会话时接收结果提醒。
 - **审查代码。** 在 Git 项目打开「审查」看未提交的差异。点具体行添加批注并发回会话。协作审查时选「审查本轮执行」，避免把其他未提交的工作混进评审。
 - **就地查资料。** 右侧可预览文件、打开内置浏览器或终端。浏览器里选择网页元素或截取局部，发送前检查截图是否含私人信息。终端支持已安装的 PowerShell、PowerShell 7、Git Bash 和 WSL。终端可关闭或重启，正在运行的命令会中断。「旁路提问」适合单独追问一个概念。
@@ -169,7 +169,7 @@
 <details>
 <summary><strong>09　openLCA 建模、影响计算与情景分析</strong></summary>
 
-**已有数据库。** 在 openLCA 打开目标库并启动 IPC，在 CGO「LCA 工作区」填写对应本机端口，点「连接并读取列表」。进入「浏览数据库」，按名称、分类或 ID 查找流、过程、产品系统和影响评价方法。在关系图与输入输出表之间切换，检查交换量、单位、供应过程和公式。
+**已有数据库。** 在 openLCA 打开目标库并启动 IPC，在 Cogito「LCA 工作区」填写对应本机端口，点「连接并读取列表」。进入「浏览数据库」，按名称、分类或 ID 查找流、过程、产品系统和影响评价方法。在关系图与输入输出表之间切换，检查交换量、单位、供应过程和公式。
 
 **新建模型。** 先备份数据库。进入「新建模型」，依次添加流并选择参考流属性、创建带定量参考流的过程、在输入输出表中补齐交换项，最后选参考过程、链接策略和过程偏好建立产品系统。每次都先看写入预览，再确认新建。
 
@@ -235,18 +235,18 @@
 
 ## 更新与排障
 
-在「设置 → 常规 → 关于与更新」检查新版。若旧版未识别到测试版更新，可从[版本列表](https://github.com/jiatongsui10-dev/cgo-releases/releases)手动下载。先备份重要数据，等待任务结束，从系统托盘退出 CGO，再安装到原目录。
+在「设置 → 常规 → 关于与更新」检查新版。若旧版未识别到测试版更新，可从[版本列表](https://github.com/jiatongsui10-dev/cgo-releases/releases)手动下载。先备份重要数据，等待任务结束，从系统托盘退出 Cogito，再安装到原目录。
 
 <details>
-<summary>如何核对 1.0.0-beta.1 安装包？</summary>
+<summary>如何核对 1.0.0-beta.2 安装包？</summary>
 
 在下载目录打开 PowerShell，运行以下命令。
 
 ```powershell
-Get-FileHash .\CGO-1.0.0-beta.1-x64-setup.exe -Algorithm SHA256
+Get-FileHash .\CGO-1.0.0-beta.2-x64-setup.exe -Algorithm SHA256
 ```
 
-应得到 `4F565A5569307BFAD700C0EFC98FF42BDB512BC2972F021C1A9F2001E9DEBA7D`。如果不一致，请勿运行。CGO 更新器会校验更新签名，该签名与 Windows 发布者证书不同。
+请与[发布页](https://github.com/jiatongsui10-dev/cgo-releases/releases/tag/v1.0.0-beta.2)安装包旁的 SHA-256 摘要核对。如果不一致，请勿运行。Cogito 更新器会校验更新签名，该签名与 Windows 发布者证书不同。
 
 </details>
 
@@ -255,10 +255,10 @@ Get-FileHash .\CGO-1.0.0-beta.1-x64-setup.exe -Algorithm SHA256
 
 | 遇到的问题 | 先检查这里 |
 | --- | --- |
-| 能打开 CGO，但模型没有回复 | 在「引擎接入」检查 CLI 路径和登录状态，再确认当前账号的模型权限和剩余额度。 |
+| 能打开 Cogito，但模型没有回复 | 在「引擎接入」检查 CLI 路径和登录状态，再确认当前账号的模型权限和剩余额度。 |
 | 模型找不到论文或项目文件 | 检查输入框上方关联的项目，确认文件已下载到本机，并检查 CLI 的目录访问权限。 |
 | 不同模型反复使用错误术语 | 检查项目记忆和「设置 → 规则与指令」，在上下文预览中核对本轮使用的术语约定。 |
 
 </details>
 
-仍有问题？请在 [Issues](https://github.com/jiatongsui10-dev/cgo-releases/issues) 提供 CGO 版本、Windows 版本、所用引擎、复现步骤和脱敏后的报错。公开反馈前请遮住账号、文件路径和未发表的研究内容。
+仍有问题？请在 [Issues](https://github.com/jiatongsui10-dev/cgo-releases/issues) 提供 Cogito 版本、Windows 版本、所用引擎、复现步骤和脱敏后的报错。公开反馈前请遮住账号、文件路径和未发表的研究内容。
