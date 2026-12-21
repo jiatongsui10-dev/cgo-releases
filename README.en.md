@@ -3,7 +3,7 @@
 ![Cogito for Windows with Codex, Claude Code and Antigravity](showcase/cover-en.png)
 
 <p align="center">
-  <strong>Bring multiple models into one research project to read papers, check data and revise manuscripts.</strong>
+  <strong>Check a result, compare independent reviews and revise the manuscript in one Windows workspace.</strong>
 </p>
 
 <p align="center">
@@ -14,20 +14,33 @@
   <a href="#quick-start">Quick start</a>　/　<a href="#feature-guide">Feature guide</a>　/　<a href="#revise-a-paper">Revise a paper</a>　/　<a href="#before-you-run-a-task">Permissions and privacy</a>　/　<a href="#updates-and-troubleshooting">Updates and troubleshooting</a>
 </p>
 
-## From reviewer comments to a final draft
+## Where did the 18% reduction come from?
 
-Open a reviewer comment in the right panel. Choose **Discuss options** to compare approaches or **Start collaboration** to assign roles. When you return to the project, the dashboard shows which comments still need attention.
+A reviewer flags a claim in Table 2. Both routes treat 1 kg of spent batteries. The footprint drops from 5.00 to 4.10 kg CO₂e. The arithmetic works, but the measurement covers **recycling alone**. A claim about the entire battery life cycle would overstate the evidence.
 
-[![Cogito desktop showing the Reviews panel for a sample battery life cycle assessment](showcase/reviews-en.png)](showcase/reviews-en.png)
+[![Table 2 and the calculation in the chat, with two reviewer comments open alongside](showcase/reviews-en.png)](showcase/reviews-en.png)
 
-<p align="center"><sub>Windows desktop · Fictional battery LCA project · Click any screenshot to enlarge</sub></p>
+*Windows screenshots with a fictional project, sample figures and scripted replies. Click an image to enlarge it.*
 
-## Discuss an idea or revise a draft?
+**Try the same check.** Add the comments under **Research workspace → Reviews**. Choose **Discuss options** to question an assumption or **Start collaboration** to divide the work. A single signed-in CLI is enough to get started.
 
-| Group discussion | Manuscript rewrite |
+## Two ways to work with the same evidence
+
+| Ask for independent reviews | Revise the manuscript in stages |
 | :--- | :--- |
-| [![Choose participants, models and reasoning effort](showcase/group-en.png)](showcase/group-en.png) | [![Assign a model to each stage of a manuscript rewrite](showcase/rewrite-en.png)](showcase/rewrite-en.png) |
-| **Still weighing options?** Pick participants and reasoning effort. Ask for independent blind reviews or set up a debate. Join the discussion or attach new evidence at any time. | **Have a draft and evidence?** Assign one model to rewrite, another to check the text against the original, and a third to finalize it. Compare versions before saving. |
+| [![Blind manuscript review with three participants](showcase/group-en.png)](showcase/group-en.png) | [![Draft, review and final revision assignments](showcase/rewrite-en.png)](showcase/rewrite-en.png) |
+| **Group discussion → Blind manuscript review.** Give each reviewer the same anonymized table and methods section. Ask which claims the data support. Each starts without prior chat or project memory. | **Collaboration → Manuscript rewrite.** Pick a model for each stage. Draft the table note, check the calculation and units, then prepare the revised text. Read the changes before saving a new version. |
+
+<details>
+<summary><strong>Return to the project · Research overview in dark mode</strong></summary>
+
+Open the overview to check the deadline and outstanding comments. In this example, neither of the two comments has been resolved. Select the next comment to continue.
+
+[![Dark research overview with two pending comments](showcase/hub-en.png)](showcase/hub-en.png)
+
+</details>
+
+**In this beta.2 build** the logo adapts to light and dark backgrounds. Theme and accent changes fade between colors unless reduced motion is enabled. In Engine connections, the status badge shows connection state and the account appears on its own detail line. Already on beta.2? Back up your work, quit the app and install manually over the existing copy. The download still uses the CGO filename.
 
 ## Research tools
 
@@ -50,7 +63,7 @@ Open a reviewer comment in the right panel. Choose **Discuss options** to compar
 
 ## Revise a paper
 
-Suppose a reviewer asks why two LCA studies report carbon emissions that cannot be compared directly.
+Now suppose the reviewer cites another LCA study. Can you compare its emissions directly with your results?
 
 **1. Import the comments.** Remove confidential details from the decision letter, attach it to a chat in your manuscript project and send this prompt.
 
